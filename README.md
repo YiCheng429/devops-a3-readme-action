@@ -22,9 +22,10 @@ Workflow 會執行 `scripts/update_readme.py`，改寫下方兩個標記之間�
 ## 自動更新區塊
 
 <!-- AUTO-UPDATE:START -->
-**最後更新時間（Asia/Taipei）：2026-12-04 21:14:33**
+**最後更新時間（Asia/Taipei）：2026-12-05 14:51:42**
 
 ### 最新 5 筆 commit
+- [`a6837f8`](https://github.com/YiCheng429/devops-a3-readme-action/commit/a6837f8) chore(readme): auto-update [skip ci] — github-actions[bot]（2026-12-04 21:14）
 - [`7eeff3b`](https://github.com/YiCheng429/devops-a3-readme-action/commit/7eeff3b) chore(readme): auto-update [skip ci] — github-actions[bot]（2026-12-03 18:35）
 - [`f9fbb88`](https://github.com/YiCheng429/devops-a3-readme-action/commit/f9fbb88) Add update-readme workflow — 429（2026-12-03 18:30）
 - [`f7bef55`](https://github.com/YiCheng429/devops-a3-readme-action/commit/f7bef55) Add scripts/update_readme.py — 429（2026-12-03 18:29）
