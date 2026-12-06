@@ -22,14 +22,14 @@ Workflow 會執行 `scripts/update_readme.py`，改寫下方兩個標記之間�
 ## 自動更新區塊
 
 <!-- AUTO-UPDATE:START -->
-**最後更新時間（Asia/Taipei）：2026-12-05 14:51:42**
+**最後更新時間（Asia/Taipei）：2026-12-06 14:39:09**
 
 ### 最新 5 筆 commit
+- [`1360310`](https://github.com/YiCheng429/devops-a3-readme-action/commit/1360310) chore(readme): auto-update [skip ci] — github-actions[bot]（2026-12-05 14:51）
 - [`a6837f8`](https://github.com/YiCheng429/devops-a3-readme-action/commit/a6837f8) chore(readme): auto-update [skip ci] — github-actions[bot]（2026-12-04 21:14）
 - [`7eeff3b`](https://github.com/YiCheng429/devops-a3-readme-action/commit/7eeff3b) chore(readme): auto-update [skip ci] — github-actions[bot]（2026-12-03 18:35）
 - [`f9fbb88`](https://github.com/YiCheng429/devops-a3-readme-action/commit/f9fbb88) Add update-readme workflow — 429（2026-12-03 18:30）
 - [`f7bef55`](https://github.com/YiCheng429/devops-a3-readme-action/commit/f7bef55) Add scripts/update_readme.py — 429（2026-12-03 18:29）
-- [`42f67f7`](https://github.com/YiCheng429/devops-a3-readme-action/commit/42f67f7) Add README.md — 429（2026-12-03 18:29）
 
 ### Open issues
 - [#1](https://github.com/YiCheng429/devops-a3-readme-action/issues/1) [PM] A3：用 GitHub Actions 自動更新 README
